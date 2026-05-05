@@ -1,0 +1,6 @@
+{
+  "name": "猫伴 MeowMate",
+  "description": "您的全方位智能养猫助手。包含每日任务提醒、健康档案管理，以及基于 Gemini 的智能猫语翻译与育儿咨询功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
